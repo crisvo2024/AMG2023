@@ -1,0 +1,1 @@
+{"function": "Tool_MPI_Allreduce","PAPI_FP_OPS": 236,"PAPI_TOT_INS": 63657014,"infiniband:::mlx5_0_1_ext:port_rcv_data": 7247,"infiniband:::mlx5_0_1_ext:port_xmit_data": 7696,"time": 2.245955,"duration": 0.010141,"call_number": 1}
